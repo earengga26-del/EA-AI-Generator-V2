@@ -1,0 +1,3 @@
+/* Minimal stylesheet to satisfy index.html reference */
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
